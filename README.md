@@ -1,5 +1,8 @@
 # Erdős #427 — least k with d dividing a sum of k consecutive primes
 
+> **Correction / citation update (2026-12-26).** OEIS A398776 is exactly k(n,d), as the array A(n,k) = the least m such that k divides p(n+1)+...+p(n+m) (submission s7prhi). Cite A398776 with that definition, and make no extension claim over OEIS on the basis of an unlocated definition. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Erdős #427 (for every n,d does some k have d | p_{n+1}+...+p_{n+k}?) has a positive answer via Shiu's theorem on strings of congruent primes (Pilatte's observation). This package is not a solution
 of the original problem and claims no prize.
 
@@ -18,4 +21,4 @@ the table, summary and verifier output.
 
 ## Novelty check (2026-12-25, dated search, not priority proof)
 
-OEIS A398776 is associated with #427 on the problem page; its definition was not located in search, so no extension claim over OEIS is made. A December-2026 conditional Lean formalisation (gist, assuming Shiu) was located earlier and is not duplicated. No December-2026 Zenodo/DataCite record located. Strict "untouched" does not hold; only the least-k table is claimed.
+OEIS A398776 is exactly k(n,d), as the array A(n,k) = least m with k | p(n+1)+...+p(n+m); no extension claim over OEIS is made. A December-2026 conditional Lean formalisation (gist, assuming Shiu) was located earlier and is not duplicated. No December-2026 Zenodo/DataCite record located. Strict "untouched" does not hold; only the least-k table is claimed.
